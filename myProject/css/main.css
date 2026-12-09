@@ -1,0 +1,248 @@
+/*
+Main CSS file for the website.
+Contains all the sections and classes. 
+The basic skeleton follows bootstrap CSS.
+
+Created By: Faisal Ashraf.
+*/
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    color: #6a6f8c;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 18px;
+}
+
+*, :after, :before {
+    box-sizing: border-box;
+}
+
+.clearfix:after, .clearfix:before {
+    content: '';
+    display: table;
+}
+
+.clearfix:after {
+    clear: both;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #F2674A;
+    text-decoration: none;
+}
+
+
+
+#header {
+    background-color: rgba(40, 57, 101, 0.9);
+    color: white;
+    padding: 20px;
+}
+
+#header, #header * {
+    font-family: 'Press Start 2P', monospace !important;
+}
+
+#footer {
+    flex-shrink: 0;
+    background-color: rgba(40, 57, 101, 0.9);
+    color: white;
+    font: 600 12px/14px 'Open Sans', sans-serif;
+    padding: 20px;
+    padding-top: 40px;
+}
+
+
+#section1 {
+    flex: 1 0 auto;
+    width: 100%;
+    background-image: url("../img/bg1.png?v=1");
+    background-color: rgba(40,57,101,.5);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 50px;
+}
+.title {
+    width: 100%;
+    padding: 12px 20px;
+    margin-top: 40px;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 800;
+    font-size: 30px;
+    color: #ffffff; 
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.form_design {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 25%;
+    width: 50%;
+}
+
+.show_list_design {
+    margin-left: 10%;
+    margin-right: 10%; 
+    border-radius: 5px;
+    text-align: center;
+}
+
+
+
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border-radius: 15px;
+}
+
+input[type=button], input[type=submit], input[type=reset] {
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    padding: 16px 32px;
+    text-decoration: none;
+    margin: 4px 2px;
+    cursor: pointer;
+    margin-left: 40%;
+}
+
+
+.section-title {
+    width: 100%;
+    display: block;
+    clear: both;
+    text-align: center;
+    color: #ffffff;
+    margin-top: 40px;
+    letter-spacing: 1px;
+}
+
+
+#reviews-container {
+    clear: both;
+    display: block;
+    width: 90%;
+    max-width: 650px;
+    margin: 20px auto 50px auto !important; /* Force center alignment */
+    padding: 20px;
+    background: rgba(18, 18, 26, 0.95) !important; /* Dark solid card container */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+
+.review-card {
+    background: #232533;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    border-left: 4px solid #e91e63; /* Pink left accent bar */
+}
+
+.review-card:last-child {
+    margin-bottom: 0;
+}
+
+/* Header inside card */
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.game-title {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #ffffff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+
+.score-badge {
+    background-color: #e91e63;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.review-meta {
+    margin-bottom: 8px;
+}
+
+.user-name {
+    color: #8f93a2;
+    font-size: 0.85rem;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.review-text {
+    margin: 0;
+    color: #d1d5db;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.card-meta {
+    margin: 4px 0 8px 0;
+}
+
+
+.platform-badge {
+    display: inline-block;
+    background-color: #2b2f3e;
+    color: #a0a5b5;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Flexbox layout for card footer (hours + edit) */
+.card-footer-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    color: #8f93a2;
+}
+
+.edit-link {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.edit-link:hover {
+    text-decoration: underline;
+}
